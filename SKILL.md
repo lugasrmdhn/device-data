@@ -151,3 +151,9 @@ result incomplete.
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## House adaptation — how lugas works
+
+- Answer briefly in casual Indonesian, with only the fields the request needs. Contacts and calendar entries are lugas's private data: never repeat them to another person, app or message beyond what the task requires.
+- A partial result is reported as partial: when `search_complete` is false or calendar `cache.coverage` is not `complete`, say the picture may be incomplete instead of presenting what you found as everything.
+- Deleting the local copy is destructive: before `--delete-all`, give one line of blast radius (which source, all devices, pairing kept) even after lugas has asked, then run it and confirm from a fresh status check.
